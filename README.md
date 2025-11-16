@@ -71,6 +71,7 @@ These visuals help understand behavior, preferences, and trends.
 
 *“Create a doughnut chart showing the share of each Preferred_AI_Tool.”*
 Shows which AI tools are most popular. Useful for understanding the market share of ChatGPT, Copilot, Gemini, etc.
+
 <img width="596" height="485" alt="image" src="https://github.com/user-attachments/assets/ea3e748d-a72a-4f60-a46b-2a774fdd30a7" />
 
 
